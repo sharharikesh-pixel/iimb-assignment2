@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bake Ur Day Airoli – Eggless Cakes, Navi Mumbai</title>
+<meta name="description" content="Order 100% eggless cakes from Bake Ur Day Airoli. Pick a cake, choose weight and message, and send your order on WhatsApp in seconds.">
+<link rel="icon" href="hero.svg">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#top">Bake Ur Day<span>Airoli</span></a>
+  <nav><a href="#menu">Menu</a><a href="#design">Design a cake</a><a href="#how">How to order</a><a href="#faq">FAQ</a><a href="#visit">Visit</a></nav>
+  <button class="icon" id="theme" aria-label="Switch light or dark mode">🌙</button>
+  <button class="icon" id="openCart" aria-label="Open your order">🛍️<span class="badge" id="badge" hidden>0</span></button>
+</div></header>
+
+<main id="top">
+<div class="wrap hero">
+  <div>
+    <span class="status"><i class="dot" id="dot"></i><span id="openTxt">Checking hours…</span></span>
+    <h1>Eggless cakes, made fresh today in Airoli</h1>
+    <p>Pick a cake, choose the weight and the message, and send your order on WhatsApp. We confirm price and time in minutes.</p>
+    <div class="acts">
+      <a class="btn" href="#design">Design your cake</a><a class="btn alt" href="#menu">Browse cakes</a>
+      <a class="btn mint" id="delivery" href="#" target="_blank" rel="noopener">Same-day delivery</a>
+      <a class="btn alt tel" href="#">Call the shop</a>
+    </div>
+    <div class="trust"><div><b>2012</b><span>Baking since</span></div><div><b>100%</b><span>Eggless & veg</span></div><div><b>750K+</b><span>Happy customers</span></div></div>
+  </div>
+  <div class="heroimg">
+    <img src="hero.svg" alt="Illustration of a raspberry drip cake">
+    <div class="chip" style="top:8%;left:-4%">🎂 Custom messages</div>
+    <div class="chip" style="bottom:10%;right:-2%">🛵 Delivered today</div>
+  </div>
+</div>
+
+<section id="menu" style="padding-top:20px"><div class="wrap">
+  <h2>Find your cake</h2><p class="sub">Filter by occasion or flavour, or search by name.</p>
+  <div class="tools">
+    <input class="search" id="q" type="search" placeholder="Search cakes, e.g. mango" aria-label="Search cakes">
+  </div>
+  <div class="occ" id="cats" role="group" aria-label="Filter cakes"></div>
+  <div class="grid" id="grid" style="margin-top:22px"></div>
+</div></section>
+
+<section id="design"><div class="wrap">
+<h2>Design your cake</h2><p class="sub">See it change as you choose. The shop confirms the final look and price.</p>
+<div class="studio"><div class="stage" id="stage" aria-live="polite"></div><div>
+<fieldset class="pick" id="p-f"><legend>Flavour</legend></fieldset>
+<fieldset class="pick" id="p-w"><legend>Weight</legend></fieldset>
+<fieldset class="pick" id="p-c"><legend>Candles</legend></fieldset>
+<label for="bmsg"><b>Message on the cake</b></label><input class="search" id="bmsg" maxlength="24" placeholder="Happy Birthday Riya">
+<button class="btn" id="badd">Add this cake to order</button></div></div></div></section>
+
+<section id="how" class="soft"><div class="wrap">
+  <h2>Order in 3 steps</h2><p class="sub">No app, no sign-up.</p>
+  <div class="steps">
+    <div><img src="step-choose.svg" alt="" style="width:100%;border-radius:14px;margin-bottom:12px"><b>1</b><h3>Add cakes</h3><p>Tap “Add” on any cake you like.</p></div>
+    <div><img src="step-personalise.svg" alt="" style="width:100%;border-radius:14px;margin-bottom:12px"><b>2</b><h3>Personalise</h3><p>Choose weight, message and pickup or delivery.</p></div>
+    <div><img src="step-send.svg" alt="" style="width:100%;border-radius:14px;margin-bottom:12px"><b>3</b><h3>Send on WhatsApp</h3><p>Your order is typed for you. We reply with price and time.</p></div>
+  </div>
+</div></section>
+
+<section id="faq"><div class="wrap" style="max-width:780px">
+  <h2>Questions</h2><p class="sub">Quick answers before you order.</p>
+  <details><summary>Are all cakes eggless?</summary><p>Yes. Every Bake Ur Day product is 100% eggless and vegetarian.</p></details>
+  <details><summary>Can I get it delivered today?</summary><p>Yes, for most cakes in and around Airoli. Order at least 3 hours ahead, or tap Same-day delivery.</p></details>
+  <details><summary>How do I pay?</summary><p>Cash, UPI, Visa, Mastercard, Amex, Amazon Pay and Sodexo.</p></details>
+  <details><summary>Can I get a photo or theme cake?</summary><p>Yes. Add any cake, then describe your idea in the notes. We’ll confirm on WhatsApp.</p></details>
+</div></section>
+
+<section><div class="wrap" style="text-align:center">
+  <h2>Follow our bakes</h2><p class="sub">New cakes and offers every week on @bakeurday.</p>
+  <div class="acts" style="justify-content:center"><a class="btn ig" href="#" target="_blank" rel="noopener">📸 Instagram</a><a class="btn alt fb" href="#" target="_blank" rel="noopener">👍 Facebook</a></div>
+</div></section>
+
+<section id="visit" class="soft"><div class="wrap visit">
+  <div>
+    <h2>Visit us</h2>
+    <p id="addr" class="sub" style="margin-bottom:10px"></p>
+    <p class="sub">Open every day, 10:00 AM to 1:00 AM</p>
+    <div class="acts"><a class="btn dir" href="#" target="_blank" rel="noopener">Get directions</a><a class="btn alt tel" href="#">Call</a><button class="btn alt" id="share">Share</button></div>
+  </div>
+  <iframe id="map" title="Map to Bake Ur Day Airoli" loading="lazy"></iframe>
+</div></section>
+</main>
+
+<footer><a class="ig" href="#" target="_blank" rel="noopener"><u>Instagram</u></a> · <a class="fb" href="#" target="_blank" rel="noopener"><u>Facebook</u></a><br>Bake Ur Day Airoli · Franchise outlet of <a href="https://bakeurday.in/" target="_blank" rel="noopener"><u>bakeurday.in</u></a> · <a href="https://bakeurday.in/refunds-cancellation-policy.html" target="_blank" rel="noopener"><u>Refund policy</u></a></footer>
+
+<div class="fabs"><a class="wa" href="#" target="_blank" rel="noopener" style="background:#25D366" aria-label="WhatsApp">💬</a><a class="tel" href="#" style="background:var(--rasp)" aria-label="Call">📞</a></div>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Your order">
+  <div class="dh"><h3>Your order</h3><button class="icon" id="closeCart" aria-label="Close">✕</button></div>
+  <div class="db">
+    <div id="lines"></div>
+    <div class="f" id="form">
+      <div class="seg" role="group" aria-label="Pickup or delivery"><button aria-pressed="true" data-m="Pickup">🏪 Pickup</button><button aria-pressed="false" data-m="Delivery">🛵 Delivery</button></div>
+      <label>Your name<input id="name" autocomplete="name"></label>
+      <label id="addrWrap" hidden>Delivery address<textarea id="daddr" rows="2"></textarea></label>
+      <label>Date<input id="date" type="date"></label>
+      <label>Time<input id="time" type="time"></label>
+      <label>Notes (optional)<textarea id="notes" rows="2" placeholder="Theme, candles, photo cake idea…"></textarea></label>
+      <div class="err" id="err" role="alert"></div>
+    </div>
+  </div>
+  <div class="df"><button class="btn" id="send">💬 Send order on WhatsApp</button></div>
+</aside>
+<div class="lb" id="lb" role="dialog" aria-label="Cake photo"><div><img id="lbImg" alt=""><p id="lbTxt"></p></div></div>
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
